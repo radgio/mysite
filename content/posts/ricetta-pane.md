@@ -16,9 +16,9 @@ tags:
 3. 350ml acqua
 4. 10g zucchero (35g per pane in cassetta)
 5. 10g lievito di birra (3g se secco)
-6. 20g burro (50g per pane in cassetta)
+6. 20g burro (50g per pane in cassetta o panini morbidi)
 7. 9g sale
-8. Se pane spennella olio per crosta croccante o latte per crosta morbida
+8. Se pane spennella olio per crosta croccante o latte per crosta morbida o uovo + latte per doratura intensa
 9. 15 Min 200 gradi statico + 10 Min ventilato. *( dipende dal forno aspetta che siano ben dorati )*
 
 Versare 310 ml di acqua fredda da frigo e il lievito nella planetaria *(tenere da parte i 40ml di acqua rimanenti)*, setacciare la farina, avviare la planetaria a velocità 1 usando il gancio , inserire la farina in planetaria un cucchiaio alla volta *aspettando che ogni cucchiaio inserito abbia assorbito l'acqua*. Dopo aver inserito tutta la farina, e che l'acqua e stata assorbita, fermare la planetaria e attendere 30 minuti. Nell'attesa sciogliere 9g di sale nei 35ml di acqua rimanente.

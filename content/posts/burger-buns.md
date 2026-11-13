@@ -6,7 +6,7 @@ cover:
   image: /images/pane.jpg
 draft: false
 categories:
-  - forno
+  - Forno
 tags:
   - burger
 ---

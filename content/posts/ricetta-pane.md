@@ -6,7 +6,7 @@ cover:
   hiddenInList: true
 draft: false
 categories:
-  - Forno
+  - forno
 tags:
   - pane
   - pancarrè

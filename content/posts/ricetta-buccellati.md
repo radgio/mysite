@@ -6,7 +6,7 @@ cover:
   image: /images/image_91419d7.jpg
 draft: false
 categories:
-  - forno
+  - Forno
 tags:
   - buccellati
 ---

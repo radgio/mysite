@@ -5,7 +5,7 @@ cover:
   hiddenInList: false
 draft: false
 categories:
-  - ricette
+  - forno
 tags:
   - panettone
 ---

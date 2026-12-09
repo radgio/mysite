@@ -5,9 +5,9 @@ cover:
   hiddenInList: false
 draft: false
 categories:
-  - forno
+  - Forno
 tags:
-  - panettone
+  - Panettone
 ---
 # Panettone Veloce delle Feste (con Planetaria)
 

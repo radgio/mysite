@@ -97,7 +97,7 @@ Per organizzarti senza fretta, puoi seguire questa scaletta oraria indicativa (a
 3. Mescola in una ciotolina scorze di agrumi, vaniglia, miele e liquore: copri con pellicola e lascia insaporire.
 
 ### Fase 1: Primo impasto
-1. Monta il **gancio** nella planetaria. Sciogli il lievito nell'acqua a temperatura ambiente nella ciotola.
+1. Monta il **gancio** nella planetaria. Sciogli il lievito nei 125 ml di acqua a temperatura ambiente nella ciotola.
 2. Aggiungi i **250 g di farina** e gli **80 g di zucchero**, avviando a velocità bassa (1–2) finché l'impasto si raccoglie intorno al gancio.
 3. Unisci i **2 tuorli** uno alla volta, aspettando che il primo sia completamente assorbito prima di inserire il secondo.
 4. Aggiungi gli **80 g di burro a pomata** in 2–3 volte, lasciando incordare bene l'impasto dopo ogni inserimento finché non si stacca dalle pareti della ciotola.

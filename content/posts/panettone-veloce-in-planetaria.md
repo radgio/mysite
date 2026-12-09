@@ -3,6 +3,7 @@ title: Panettone Veloce in Planetaria
 date: 2026-12-09T07:57:00.000+01:00
 cover:
   hiddenInList: false
+  image: /images/panettone-traditionale.webp
 draft: false
 categories:
   - Forno

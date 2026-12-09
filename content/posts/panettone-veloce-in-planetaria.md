@@ -5,8 +5,7 @@ cover:
   hiddenInList: false
   image: /images/panettone-traditionale.webp
 draft: false
-categories:
-  - Forno
+categories: []
 tags:
   - Panettone
 ---

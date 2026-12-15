@@ -41,7 +41,7 @@ Per organizzarti senza fretta, puoi seguire questa scaletta oraria indicativa (a
 
 ### Materie prime (con piccolo margine di sicurezza)
 
-* **Farina forte (Manitoba o W 340–380):** 600 g
+* **Farina forte (Manitoba o W 340–380):** 500 g
 * **Burro:** 250 g
 * **Zucchero semolato:** 150 g
 * **Uova medie:** 6 uova (servono 5 tuorli + 1 di scorta)

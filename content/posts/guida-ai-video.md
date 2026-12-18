@@ -51,6 +51,12 @@ PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python run_8gb_fast.py \
 ffmpeg -y -i /mnt/c/Users/giova/Desktop/nome_video.mp4 -vn -ar 40000 -ac 1 /mnt/c/Users/giova/Desktop/voce_campione.wav
 ```
 
+### A2. Conversione vocale registrato (.ogg / .m4a / .mp3) in .wav (su Debian)
+Prima di caricare la tua registrazione in Applio (o nello script Avatar), convertila in formato `.wav` standard:
+```bash
+ffmpeg -y -i /mnt/c/Users/giova/Desktop/audio.ogg -ar 40000 -ac 1 /mnt/c/Users/giova/Desktop/audio_convertito.wav
+```
+
 ### B. Addestramento di una nuova voce (scheda *Addestramento*)
 1. Avvia `D:\Applio\run-applio.bat` e apri nel browser `http://127.0.0.1:6969`.
 2. Inserisci il **Nome del Modello** (es. `Leo`) e copia il file audio dentro `D:\Applio\assets\datasets\Leo\`.
